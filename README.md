@@ -29,6 +29,7 @@ Podcast apps let you subscribe to, download, and listen to podcasts. This list c
 - [Castbox](https://castbox.fm) - Free podcast player for iOS and Android with in-app discovery and audio chapters.
 - [Podimo](https://podimo.com) - Podcast app focused on exclusive content. Available in select European countries.
 - [Fountain](https://fountain.fm) - Podcast app with Bitcoin streaming payments (value-for-value). Podcast 2.0 compatible.
+- [Clearcast](https://clearcast.pro) - Podcast player that finds the ads in each episode and skips them, with an Undo. Free on 100+ popular shows, and a subscription covers every show you follow. Also has chapters, transcripts, sync between phones and OPML import. Available on [iOS](https://apps.apple.com/app/clearcast-podcasts/id6762140704) and [Android](https://play.google.com/store/apps/details?id=pro.clearcast.app).
 
 ## iOS Only
 
@@ -77,6 +78,7 @@ Podcast apps that use AI to enhance listening, discovery, or recall:
 - [Snipd](https://www.snipd.com) - AI-powered podcast highlights. Automatically detects key moments and generates summaries.
 - [Podcastle](https://podcastle.ai) - AI transcription, voice cloning, and editing tools for podcast creators.
 - [Wondercraft](https://www.wondercraft.ai) - AI podcast creation platform.
+- [Clearcast](https://clearcast.pro) - Podcast player that finds the ads in each episode and skips them, with an Undo. Free on 100+ popular shows, and a subscription covers every show you follow. Also has chapters, transcripts, sync between phones and OPML import. Available on [iOS](https://apps.apple.com/app/clearcast-podcasts/id6762140704) and [Android](https://play.google.com/store/apps/details?id=pro.clearcast.app).
 
 ## Podcast 2.0 Compatible
 
