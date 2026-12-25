@@ -38,6 +38,7 @@ Podcast apps let you subscribe to, download, and listen to podcasts. This list c
 - [iCatcher!](https://icatcherpodcast.com) - Highly customizable iOS podcast player with granular download and playback settings.
 - [Apple Podcasts](https://podcasts.apple.com) - The built-in podcast app on iOS and macOS. Free, no account required.
 - [Reeder](https://reederapp.com) - RSS reader with podcast support for iOS and macOS.
+- [Atheer Podcasts](https://atheerapp.org/) - Podcast player for iPhone and iPad with searchable Arabic and English transcripts, right-to-left reading and timestamp sharing. Free playback with optional Pro features.
 
 ## Android Only
 
