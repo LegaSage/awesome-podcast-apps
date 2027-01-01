@@ -77,6 +77,7 @@ Podcast apps that use AI to enhance listening, discovery, or recall:
 - [Snipd](https://www.snipd.com) - AI-powered podcast highlights. Automatically detects key moments and generates summaries.
 - [Podcastle](https://podcastle.ai) - AI transcription, voice cloning, and editing tools for podcast creators.
 - [Wondercraft](https://www.wondercraft.ai) - AI podcast creation platform.
+- [Podvast](https://podvast.app/) - A new form of AI podcast listening for accelerated learning, with short audio briefings on AI, science and world affairs, linked sources and recall checks.
 
 ## Podcast 2.0 Compatible
 
